@@ -1,11 +1,11 @@
 {
-  "version": "0.10.0",
-  "notes": "Saved queues, pins on Home, listening history, playlists that hold a song, start with Windows, a shortcut that opens Rise from any program, and updates inside Rise.",
-  "pub_date": "2026-12-29T20:35:16Z",
+  "version": "0.10.1",
+  "notes": "Easier to read: listening history by day, menus in groups, and a settings button at the top.",
+  "pub_date": "2026-12-29T22:11:59Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM0Zrak1FRXFCTjJYWmxYYjJlc3ZsUThYaW0zSDBZV0ZVOHExdW1GU01JUW1ObDZwUE16dWh4SGQ4UGdDYTdmMzl5V2lhd0I5WjU2aitLSGJZT01KNkUzc2xrUndWcHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTc2MzQ5CWZpbGU6UmlzZV8wLjEwLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTAuMAp2L3dHTnFKc2YxM3F2eDExNkx6cVN4ZzRBeHBYdlowN0tMSWJhdGNiWWtvUnhXcVRlZTRtTjIxbnJqRFh5a3lVNzNBcFhQZmlmbmFXMjQwUFVTY1RBUT09Cg==",
-      "url": "https://raw.githubusercontent.com/czarnabulka/rise-releases/main/Rise_0.10.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM0Zrak1FRXFCTnhkTS9VTDBMNStIbFoyMUU3aDFwTW9lZ2k4VGlSajdtWFNlSHk3aVpWcXcvano1YWVicFMxTFZieUNNZm5yN050bkV0dmRRZHNZamdQZVl5bk04RkFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTgyMzE5CWZpbGU6UmlzZV8wLjEwLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTAuMQpzOGdvMXgwT25pN1JMdHFPSlN4T2ZxQlg1UXlpSGRiMGlDaXZ6Y3VGZ0tOejlJRXJ0WWFnbHpHandmQnh2NGFMK2JGbVdEOUJNaFY2NWlSYVloYnpEdz09Cg==",
+      "url": "https://raw.githubusercontent.com/czarnabulka/rise-releases/main/Rise_0.10.1_x64-setup.exe"
     }
   }
 }
