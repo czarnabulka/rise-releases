@@ -1,11 +1,11 @@
 {
-  "version": "0.10.1",
-  "notes": "Easier to read: listening history by day, menus in groups, and a settings button at the top.",
-  "pub_date": "2026-12-29T22:11:59Z",
+  "version": "0.11.0",
+  "notes": "New: a settings page, Polish, and the new Rise logo.\n\n— Polski —\nNowość: strona ustawień, język polski i nowe logo Rise.",
+  "pub_date": "2026-12-29T22:21:33Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM0Zrak1FRXFCTnhkTS9VTDBMNStIbFoyMUU3aDFwTW9lZ2k4VGlSajdtWFNlSHk3aVpWcXcvano1YWVicFMxTFZieUNNZm5yN050bkV0dmRRZHNZamdQZVl5bk04RkFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTgyMzE5CWZpbGU6UmlzZV8wLjEwLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTAuMQpzOGdvMXgwT25pN1JMdHFPSlN4T2ZxQlg1UXlpSGRiMGlDaXZ6Y3VGZ0tOejlJRXJ0WWFnbHpHandmQnh2NGFMK2JGbVdEOUJNaFY2NWlSYVloYnpEdz09Cg==",
-      "url": "https://raw.githubusercontent.com/czarnabulka/rise-releases/main/Rise_0.10.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM0Zrak1FRXFCTnl2WFAxWVRieDV1dXMrM0NzalUvRWtRTy9CbkxVcFgwNGZacWxmaWpmdlFYWlA0VnRtbHVlQmxlbVJxYUxWc2FUT1hZbUhYdjJGbDBNQjVKVWhxNWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTgyODU5CWZpbGU6UmlzZV8wLjExLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTEuMApUU2pTY3BlcWpFODBWYlBlTSs0S1hSdmJuMWFMVlpGLzg1cWhpWmE0by9LRklBS1VsS01pSWprZkRTemZhcFNhdmJpaTg0VVNuYjF2ZURqVHpWcG9Cdz09Cg==",
+      "url": "https://raw.githubusercontent.com/czarnabulka/rise-releases/main/Rise_0.11.0_x64-setup.exe"
     }
   }
 }
