@@ -1,11 +1,11 @@
 {
-  "version": "0.15.0",
-  "notes": "New: your listening summary. Press Your summary on Home to see a month, a year or all time: hours, top artists, songs and albums. Your top songs can become a playlist.\n\n— Polski —\nNowość: podsumowanie słuchania. Naciśnij Podsumowanie na głównej i zobacz miesiąc, rok albo cały czas: godziny, najczęstszych wykonawców, utwory i albumy. Najczęstsze utwory zapiszesz jako playlistę.",
-  "pub_date": "2026-12-30T13:46:03Z",
+  "version": "0.16.0",
+  "notes": "New: your listening summary can load your earlier years from the files Spotify sends you. Open Your summary on Home; the steps are at the bottom of the page.\n\n— Polski —\nNowość: podsumowanie słuchania wczytuje Twoje wcześniejsze lata z plików, które wysyła Spotify. Otwórz Podsumowanie na głównej, kroki znajdziesz na dole strony.",
+  "pub_date": "2026-12-30T16:45:26Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM0Zrak1FRXFCTjJzMURtUUNoZlVNTk92dWh1dXUwTVdiR3p6ZzVUcFpScEk1SU9VSTRTSzcyTE5EVGI5ZHZlSnpjTjRQQkROa0lyc0o5U3dDMTlKNU9EVVJzL0FMQUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjM2Nzc4CWZpbGU6UmlzZV8wLjE1LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTUuMApYcTY4YVVZUG1KZHBRZTQ1KzBQTVdlMFoySGVPa0trUGZiVWwvb3E5WndrdHBFdTRrb2grU2c3SnNhVHhINnhISHREYVRQSUduNVFrYkNBT2NyUmtDZz09Cg==",
-      "url": "https://raw.githubusercontent.com/czarnabulka/rise-releases/main/Rise_0.15.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM0Zrak1FRXFCTi9Kd1BSRWtEUFdXcEoza1c0QWpHNTd1eERmc0tBK3lDci90bDBVb3gvK0ZCRE1PdWRhcDhSejduSGNxbng5WEd3R000WHE3alplTFlTaHZSWUpDbUFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjM5MDI5CWZpbGU6UmlzZV8wLjE2LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTYuMApTaGVTa0V1ckE4YlJBQjVpemZnR2h2YmpUOTB4VHZlWE5LMHpvcDJVdTV1U2J6ajA4VnlpMWRqSGN3eHpQb1FNZXhLeGlDVVRwdG1pUU8zY1dyQmNEdz09Cg==",
+      "url": "https://raw.githubusercontent.com/czarnabulka/rise-releases/main/Rise_0.16.0_x64-setup.exe"
     }
   }
 }
