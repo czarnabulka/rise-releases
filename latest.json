@@ -1,11 +1,11 @@
 {
-  "version": "0.18.0",
-  "notes": "New: the Friends tab. See what your friends play in Rise, and play it or add it to your queue with one click. Turn it on in Friends and send your code to a friend.\n\nAlso new, in Settings under Sound: sound quality, and a pause or a smooth change between songs.\n\n— Polski —\nNowość: zakładka Znajomi. Zobacz, czego słuchają znajomi w Rise, i jednym kliknięciem włącz to albo dodaj do kolejki. Włącz ją w Znajomych i wyślij komuś swój kod.\n\nNowe są też ustawienia dźwięku: jakość oraz przerwa albo płynne przejście między utworami.",
-  "pub_date": "2026-12-30T22:44:35Z",
+  "version": "0.18.1",
+  "notes": "Better: with Smoothly chosen under Between songs, the music only dips a little while songs change, instead of going quiet.\n\n— Polski —\nLepiej: przy ustawieniu Płynnie muzyka tylko lekko się ścisza, gdy zmienia się utwór, zamiast całkiem cichnąć.",
+  "pub_date": "2026-12-30T23:06:55Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM0Zrak1FRXFCTjZHSmFNcmdPTytHK3hXYXJWbkhBOGNUT1BkMDJWQVVIejlXTkI5UEFPZHJxSzEwaDViRlVNMUNXRVhBczVwVjFTRDJlUWdTRnZuOGM1MEowVXlYZUFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjcwMjE1CWZpbGU6UmlzZV8wLjE4LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTguMApuTG40VVFNVE9YZ3FSWFNiMHd5NEwvQVQ5bUV5YWxIZUdBQlJWejZ0Ty82RnBEQ2ZUbXdFOEF2eGI3eXRiSU9jV1VGaGE3YytqTVArMUthWEZydFREUT09Cg==",
-      "url": "https://raw.githubusercontent.com/czarnabulka/rise-releases/main/Rise_0.18.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM0Zrak1FRXFCTnhRT1BpMlpEY2pWTkRBaDFWZnJzdUZhMnVMM09wV0NqZkZFN05JYVpDQncyZGJmb0Vkd3lPeHpoSXlWMkFaVEs4a3d2MU5ibE9OaDd6ZmE4NEl2MWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjcxODc1CWZpbGU6UmlzZV8wLjE4LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTguMQpMZG5sdExGRjFWMndoQkVxVVQrSmhUQkFSeUhCa1E2MENiVDh0d1lHMkxIK2lYdXhmeFNobmZKTmxhb2UyWHNIZG1XWkdaR2V1Mi9xeDMyY3NqSUxCdz09Cg==",
+      "url": "https://raw.githubusercontent.com/czarnabulka/rise-releases/main/Rise_0.18.1_x64-setup.exe"
     }
   }
 }
