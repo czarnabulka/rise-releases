@@ -1,11 +1,11 @@
 {
-  "version": "0.13.0",
-  "notes": "New: invite a friend from Settings, so they can skip creating an app at Spotify. The first setup is shorter: Spotify's player downloads by itself, and pasting is enough.\n\n— Polski —\nNowość: w ustawieniach możesz zaprosić znajomego, a wtedy nie musi zakładać własnej aplikacji w Spotify. Pierwsza konfiguracja jest krótsza: odtwarzacz Spotify pobiera się sam, a kody wystarczy wkleić.",
-  "pub_date": "2026-12-30T08:17:28Z",
+  "version": "0.14.0",
+  "notes": "New: a full screen with a large cover, big lyrics and the colors of the cover. Press F or click the song in the bar; Esc closes it. Spotify's player now renews itself in the background before its 90 days end.\n\n— Polski —\nNowość: widok na pełny ekran z dużą okładką, dużym tekstem piosenki i kolorami okładki. Naciśnij F albo kliknij piosenkę na dolnym pasku, a Esc zamknie widok. Odtwarzacz Spotify odnawia się teraz sam w tle, zanim minie jego 90 dni.",
+  "pub_date": "2026-12-30T13:10:10Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM0Zrak1FRXFCTnlUc1dQZmNWdmk5VVV1b25SUEVNMy9LbS9teXRiQndzRHJxMndzQUUxT1NMdWRTMEg4WVpFZysvSmJXaDhlenp3aFpRTkovcGtHM2dhb0Z1M0RCQXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjE4NjE1CWZpbGU6UmlzZV8wLjEzLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTMuMApjY1ZsNXc4RTlSVExmZ251RVJZZ0tDV2ZuQi92cEdOemM0bTVScmIyUEpRZ3pGT1lDUFJRTDRHdHhoWGMwektsZlZwWWZkZ1o0K3RFaXBMN0p3dzNCUT09Cg==",
-      "url": "https://raw.githubusercontent.com/czarnabulka/rise-releases/main/Rise_0.13.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM0Zrak1FRXFCTnhnWmZOalAyYldScmczM055MnpmTTU1VUVvRjA3cDhpSHkyTk9mdWpRRThvZTZySjhpRElpNXo3OVZtSFBKck1lMHp2bFVvcHZ3WmZPSFpBVVc5eXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjM1ODI2CWZpbGU6UmlzZV8wLjE0LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTQuMApETkVuTFZyTkhHbEc0WEJ4Wmk5TEF5c1ZPR1puVlArVzUxc3BTbDR1RUtmdzFzREo0YWhwZ2htaXhlZ0x3bElyWFI1ZnBRNFpwWkM0ai9uRG5HSmNCUT09Cg==",
+      "url": "https://raw.githubusercontent.com/czarnabulka/rise-releases/main/Rise_0.14.0_x64-setup.exe"
     }
   }
 }
