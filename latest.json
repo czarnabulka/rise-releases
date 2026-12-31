@@ -1,11 +1,11 @@
 {
-  "version": "0.18.1",
-  "notes": "Better: with Smoothly chosen under Between songs, the music only dips a little while songs change, instead of going quiet.\n\n— Polski —\nLepiej: przy ustawieniu Płynnie muzyka tylko lekko się ścisza, gdy zmienia się utwór, zamiast całkiem cichnąć.",
-  "pub_date": "2026-12-30T23:06:55Z",
+  "version": "0.20.0",
+  "notes": "New: one invitation for everybody. It leads to the download, sets up Rise and makes you friends at once. Friends who wait to be let in at Spotify send you their email by themselves, under Friends. Albums, playlists and artists can be added to your library from their menu.\n\n— Polski —\nNowość: jedno zaproszenie dla wszystkich. Prowadzi do pobrania, konfiguruje Rise i od razu dodaje Was do znajomych. Kto czeka na wpuszczenie w Spotify, sam przysyła Ci swój e-mail do zakładki Znajomi. Albumy, playlisty i wykonawców dodasz do biblioteki prosto z menu.",
+  "pub_date": "2026-12-31T09:02:40Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM0Zrak1FRXFCTnhRT1BpMlpEY2pWTkRBaDFWZnJzdUZhMnVMM09wV0NqZkZFN05JYVpDQncyZGJmb0Vkd3lPeHpoSXlWMkFaVEs4a3d2MU5ibE9OaDd6ZmE4NEl2MWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjcxODc1CWZpbGU6UmlzZV8wLjE4LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTguMQpMZG5sdExGRjFWMndoQkVxVVQrSmhUQkFSeUhCa1E2MENiVDh0d1lHMkxIK2lYdXhmeFNobmZKTmxhb2UyWHNIZG1XWkdaR2V1Mi9xeDMyY3NqSUxCdz09Cg==",
-      "url": "https://raw.githubusercontent.com/czarnabulka/rise-releases/main/Rise_0.18.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM0Zrak1FRXFCTitUZjlHSnBDZE5Ec1UzNFArUG1pdU54WTg0cUZ0QmxWQ0FVTUxNWk84ZCs4dUVaRnk3djc4OTFGeVNLei93VjcxbDZvREVqbUR4TkNMQ0dwLys4SlFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzA4MDc5CWZpbGU6UmlzZV8wLjIwLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjAuMApmYUk4UG1Nb1pVcE5oOHUwWm9ZalUzUzVZa0ppbVBoUmYxM3E3T2lkb2dJM1RLZTNDMERIbkQyMm5RbkhyRjNQT1Zaa2tuU0JwRFEwTEhzZjZPV2RBUT09Cg==",
+      "url": "https://raw.githubusercontent.com/czarnabulka/rise-releases/main/Rise_0.20.0_x64-setup.exe"
     }
   }
 }
