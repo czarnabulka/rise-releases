@@ -1,11 +1,11 @@
 {
-  "version": "0.23.0",
-  "notes": "New: send songs, albums and playlists to friends. Right-click one and choose “Send to a friend…”. Your friend gets a note and finds it under Friends, to play, queue or save. If their Rise is closed, it arrives later. Both of you need this version.\n\n— Polski —\nNowość: wysyłanie piosenek, albumów i playlist do znajomych. Kliknij prawym przyciskiem i wybierz „Wyślij znajomemu…”. Znajomy dostanie powiadomienie i znajdzie to w zakładce Znajomi, gdzie może to włączyć, dodać do kolejki albo zapisać. Jeśli ma wyłączone Rise, dostanie to później. Obie osoby potrzebują tej wersji.",
-  "pub_date": "2027-01-02T17:20:33Z",
+  "version": "0.24.0",
+  "notes": "New: Rise wears the colors of the cover. The blurred cover of the playing song is the background, and buttons and panels take its real colors, fading over with every new album. Prefer it softer? Settings, Look, “Strength of the cover’s colors”.\n\n— Polski —\nNowość: Rise przybiera kolory okładki. Tłem jest rozmyta okładka granej piosenki, a przyciski i panele biorą jej prawdziwe kolory i płynnie zmieniają się z każdym albumem. Wolisz delikatniej? Ustawienia, Wygląd, „Siła kolorów okładki”.",
+  "pub_date": "2027-01-02T17:56:30Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM0Zrak1FRXFCTjQ5UDBsdEpPQ3NmZGtDSTdlMTA1cUNkWDFsVzdNYXh5aVkyRDFOcXh6TnNJb2pyRkRaVFVGTkRUVENscVZzTzdWbkRjUVk5ZitiZGs0T21OQlM1NUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODgwNTc4CWZpbGU6UmlzZV8wLjIzLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjMuMApHakhXL2srWHhBQ2JtbS9lR1ZWNmpwSjlIbDhsbmV1TnhocWxmZWJ3WHdPU01XOEpvRWZsMzJLdVg5ZjVvZlRPNllJaklCV1J1dnRKVUcrMi9PeW9EQT09Cg==",
-      "url": "https://raw.githubusercontent.com/czarnabulka/rise-releases/main/Rise_0.23.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM0Zrak1FRXFCTjBrRlVSdm04K085UVRFVGpKSjFPejAraVpjVS9UcE9TcitKWlRyMlpxdTBucitVRmxtbGhYMWtnOWxBOGg0SVN2M25zVDFNQnI3aGxOZlR4aHJlTmdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4OTEyNTAxCWZpbGU6UmlzZV8wLjI0LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjQuMApOM09YOENxVkpPS2ZnV1JLNU9hQjU1V2dWS0UwZHJSOEtOSjRPV2lZUnJDY29ISTNtbm1JQ0lBd0NCTEw1My8xTkZjMnJzb3FLWVc0TlVuaHJ4cWtEZz09Cg==",
+      "url": "https://raw.githubusercontent.com/czarnabulka/rise-releases/main/Rise_0.24.0_x64-setup.exe"
     }
   }
 }
