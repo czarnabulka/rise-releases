@@ -1,11 +1,11 @@
 {
-  "version": "0.24.0",
-  "notes": "New: Rise wears the colors of the cover. The blurred cover of the playing song is the background, and buttons and panels take its real colors, fading over with every new album. Prefer it softer? Settings, Look, “Strength of the cover’s colors”.\n\n— Polski —\nNowość: Rise przybiera kolory okładki. Tłem jest rozmyta okładka granej piosenki, a przyciski i panele biorą jej prawdziwe kolory i płynnie zmieniają się z każdym albumem. Wolisz delikatniej? Ustawienia, Wygląd, „Siła kolorów okładki”.",
-  "pub_date": "2027-01-02T17:56:30Z",
+  "version": "0.25.1",
+  "notes": "New: shared stats with friends. Under Friends, invite them to a quiz about who of you listens the most, who at night and who to one song over and over. Then come awards, how well your tastes match, and one playlist of your favorites. Nobody's numbers are sent before they agree. Everybody needs this version.\n\nAlso, since 0.24.0, Rise wears the colors of the cover.\n\n— Polski —\nNowość: wspólne statystyki ze znajomymi. W zakładce Znajomi zaproś ich do quizu o tym, kto z Was słucha najwięcej, kto nocą, a kto w kółko jednej piosenki. Potem są wyróżnienia, dopasowanie gustów i playlista z Waszymi ulubionymi. Nikt nie udostępnia statystyk bez swojej zgody. Wszyscy potrzebują tej wersji.\n\nOd 0.24.0 Rise przybiera też kolory okładki.",
+  "pub_date": "2027-01-02T18:42:38Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM0Zrak1FRXFCTjBrRlVSdm04K085UVRFVGpKSjFPejAraVpjVS9UcE9TcitKWlRyMlpxdTBucitVRmxtbGhYMWtnOWxBOGg0SVN2M25zVDFNQnI3aGxOZlR4aHJlTmdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4OTEyNTAxCWZpbGU6UmlzZV8wLjI0LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjQuMApOM09YOENxVkpPS2ZnV1JLNU9hQjU1V2dWS0UwZHJSOEtOSjRPV2lZUnJDY29ISTNtbm1JQ0lBd0NCTEw1My8xTkZjMnJzb3FLWVc0TlVuaHJ4cWtEZz09Cg==",
-      "url": "https://raw.githubusercontent.com/czarnabulka/rise-releases/main/Rise_0.24.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM0Zrak1FRXFCTnhrdFpPSW84dkwxS08rb1YzOWVFRWZPSlh5VlNsU0p5ZUZiM3V5bGRpd2tOM3loSWs3MXc0Y1cvQ3lpZHJlWmRrdWhxbUdQTlFWelBzOGZiZm1VbVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4OTE1MzM4CWZpbGU6UmlzZV8wLjI1LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjUuMQpTeWtyWTd0NWo4OHlpUnpMSU5GRExjOGloZ3hSRzJVekVkQXJ6OUl1eHZoYTdBSFIyd0lWbU9wejM0angzZFIyR2FTQnRYVGVWb2kwc3dkUlhzb1lCUT09Cg==",
+      "url": "https://raw.githubusercontent.com/czarnabulka/rise-releases/main/Rise_0.25.1_x64-setup.exe"
     }
   }
 }
