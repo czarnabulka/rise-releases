@@ -1,11 +1,11 @@
 {
-  "version": "0.22.0",
-  "notes": "New: repeat a song with one press. The first press of the repeat button repeats the song, the second the list, the third turns it off. Right-click shows all three. You can also choose “Repeat this song” in the menu of any song, or press R. The queue shows that a song repeats and lets you stop it.\n\n— Polski —\nNowość: puszczanie piosenki w kółko jednym kliknięciem. Pierwsze kliknięcie przycisku powtarzania powtarza piosenkę, drugie listę, trzecie wyłącza. Prawy przycisk myszy pokazuje wszystkie trzy opcje. Możesz też wybrać „Puszczaj w kółko” w menu dowolnej piosenki albo nacisnąć R. Kolejka pokazuje, że utwór się powtarza, i pozwala to zatrzymać.",
-  "pub_date": "2027-01-01T11:03:08Z",
+  "version": "0.23.0",
+  "notes": "New: send songs, albums and playlists to friends. Right-click one and choose “Send to a friend…”. Your friend gets a note and finds it under Friends, to play, queue or save. If their Rise is closed, it arrives later. Both of you need this version.\n\n— Polski —\nNowość: wysyłanie piosenek, albumów i playlist do znajomych. Kliknij prawym przyciskiem i wybierz „Wyślij znajomemu…”. Znajomy dostanie powiadomienie i znajdzie to w zakładce Znajomi, gdzie może to włączyć, dodać do kolejki albo zapisać. Jeśli ma wyłączone Rise, dostanie to później. Obie osoby potrzebują tej wersji.",
+  "pub_date": "2027-01-02T17:20:33Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM0Zrak1FRXFCTjgzdjJVTnFoRFNHdmpQY2dTYXZ2UndhQ0NvNERLNnJtMldxbWdmMUE5YzRGNUZjc1hrbUs1RkpxWTZTckF5TkVFV0t3QUlhZUx0YWt4cXkydG9UbkFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzYwNTM3CWZpbGU6UmlzZV8wLjIyLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjIuMAp6NndKVU14dHpEeDQxWVNVMFBsNVlLenpCbG10L0htMWQwaDF2cmFDeFI5SU94NDBnSmpGRWRXTVpBZzNBTERsa3V5ZW5SRnk1VzlZeWYrR0JudWJBUT09Cg==",
-      "url": "https://raw.githubusercontent.com/czarnabulka/rise-releases/main/Rise_0.22.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM0Zrak1FRXFCTjQ5UDBsdEpPQ3NmZGtDSTdlMTA1cUNkWDFsVzdNYXh5aVkyRDFOcXh6TnNJb2pyRkRaVFVGTkRUVENscVZzTzdWbkRjUVk5ZitiZGs0T21OQlM1NUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODgwNTc4CWZpbGU6UmlzZV8wLjIzLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjMuMApHakhXL2srWHhBQ2JtbS9lR1ZWNmpwSjlIbDhsbmV1TnhocWxmZWJ3WHdPU01XOEpvRWZsMzJLdVg5ZjVvZlRPNllJaklCV1J1dnRKVUcrMi9PeW9EQT09Cg==",
+      "url": "https://raw.githubusercontent.com/czarnabulka/rise-releases/main/Rise_0.23.0_x64-setup.exe"
     }
   }
 }
